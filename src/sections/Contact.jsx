@@ -2,24 +2,24 @@ import { site } from '../data/site'
 
 export default function Contact() {
   return (
-    <section id="contact" className="bg-ink py-24 md:py-32 relative overflow-hidden">
+    <section id="contact" className="bg-forest py-24 md:py-32 relative overflow-hidden">
       
-      {/* Decorative background texture/pattern */}
-      <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#fdfaf1 1px, transparent 1px)', backgroundSize: '32px 32px' }}></div>
+      {/* Decorative background texture */}
+      <div className="absolute inset-0 opacity-[0.05] pointer-events-none" style={{ backgroundImage: 'radial-gradient(#fdfaf1 1px, transparent 1px)', backgroundSize: '32px 32px' }}></div>
 
       <div className="max-w-4xl mx-auto px-6 relative z-10 reveal">
         
         {/* The "Letterpress" Card */}
-        <div className="border border-parchment/20 bg-ink p-8 md:p-16 relative">
+        <div className="border border-parchment/20 bg-forest p-8 md:p-16 relative">
           
           {/* Decorative Corner Accents */}
-          <div className="absolute top-4 left-4 w-6 h-6 border-t border-l border-rust"></div>
-          <div className="absolute top-4 right-4 w-6 h-6 border-t border-r border-rust"></div>
-          <div className="absolute bottom-4 left-4 w-6 h-6 border-b border-l border-rust"></div>
-          <div className="absolute bottom-4 right-4 w-6 h-6 border-b border-r border-rust"></div>
+          <div className="absolute top-4 left-4 w-6 h-6 border-t border-l border-rose"></div>
+          <div className="absolute top-4 right-4 w-6 h-6 border-t border-r border-rose"></div>
+          <div className="absolute bottom-4 left-4 w-6 h-6 border-b border-l border-rose"></div>
+          <div className="absolute bottom-4 right-4 w-6 h-6 border-b border-r border-rose"></div>
 
           <div className="text-center max-w-2xl mx-auto">
-            <p className="font-display text-rust tracking-[0.3em] uppercase text-sm mb-6">
+            <p className="font-display text-rose tracking-[0.3em] uppercase text-sm mb-6">
               Get in Touch
             </p>
             <h2 className="text-4xl md:text-5xl text-parchment mb-8 font-normal tracking-wide">
@@ -35,7 +35,7 @@ export default function Contact() {
             
             <a 
               href={`mailto:${site.email}`} 
-              className="group inline-flex items-center gap-3 border border-parchment/40 bg-transparent px-8 py-4 text-sm tracking-widest uppercase text-parchment hover:bg-parchment hover:text-ink transition-all duration-300"
+              className="group inline-flex items-center gap-3 border border-parchment/40 bg-transparent px-8 py-4 text-sm tracking-widest uppercase text-parchment hover:bg-parchment hover:text-forest transition-all duration-300"
             >
               <span>{site.email}</span>
               <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
