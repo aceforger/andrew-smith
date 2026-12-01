@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Parchment Background -->
+  <rect width="64" height="64" rx="8" fill="#fdfaf1" />
+  
+  <!-- Rust Border -->
+  <rect x="4" y="4" width="56" height="56" rx="4" fill="none" stroke="#995b47" stroke-width="2" />
+  
+  <!-- Inner Decorative Border -->
+  <rect x="8" y="8" width="48" height="48" rx="2" fill="none" stroke="#e6dac1" stroke-width="1" />
+  
+  <!-- Monogram "A" and "S" -->
+  <text x="32" y="40" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#2c1e16" text-anchor="middle" letter-spacing="1">AS</text>
+  
+  <!-- Small decorative diamond divider -->
+  <polygon points="32,48 35,51 32,54 29,51" fill="#995b47" />
+</svg>

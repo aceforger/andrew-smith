@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+@theme {
+  --color-parchment: #fdfaf1;
+  --color-parchment-dark: #f4ebd8;
+  --color-ink: #2c1e16;
+  --color-ink-light: #5c4a3d;
+  --color-rust: #995b47;
+  --color-border: #e6dac1;
+
+  --font-serif: 'Lora', Georgia, serif;
+  --font-display: 'Cinzel', Georgia, serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-serif);
+    color: var(--color-ink);
+    background: var(--color-parchment);
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+    line-height: 1.2;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  ::selection { background: var(--color-rust); color: var(--color-parchment); }
+  :focus-visible { outline: 2px solid var(--color-rust); outline-offset: 3px; }
+}
+
+/* Elegant Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1s cubic-bezier(0.2, 0.8, 0.2, 1), transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Realistic Book Shadow */
+.book-mockup {
+  border-radius: 2px 6px 6px 2px;
+  box-shadow: 
+    -4px 4px 10px rgba(44, 30, 22, 0.1),
+    8px 16px 40px rgba(44, 30, 22, 0.2),
+    inset 4px 0 10px rgba(255, 255, 255, 0.4),
+    inset -2px 0 5px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+/* The spine fold */
+.book-mockup::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; bottom: 0; width: 12px;
+  background: linear-gradient(to right, rgba(0,0,0,0.15), rgba(255,255,255,0.1) 20%, rgba(0,0,0,0.05));
+  border-radius: 2px 0 0 2px;
+}
